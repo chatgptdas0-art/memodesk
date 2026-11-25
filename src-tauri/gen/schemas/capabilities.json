@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Default permissions for the MemoDesk desktop window","local":true,"windows":["main"],"permissions":["core:default","core:window:allow-destroy","core:window:allow-hide","core:window:allow-show","core:window:allow-set-focus","sql:default","sql:allow-execute","notification:default"]}}

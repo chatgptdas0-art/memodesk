@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.target/
+src-tauri/target/
+.DS_Store
+*.log
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.*
+MemoDesk_v1.1.0_Shared_Release/
+MemoDesk_v1.1.0_Shared_Release.zip
